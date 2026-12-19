@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE metadata SYSTEM "http://www.fgdc.gov/metadata/fgdc-std-001-1998.dtd">
+<metadata>
+<idinfo>
+<citation>
+<citeinfo>
+<origin>Endangered Species Recovery Program</origin>
+<pubdate>1999</pubdate>
+<title>Historical lakes of the San Joaquin Valley</title>
+<geoform>vector digital data</geoform>
+<pubinfo>
+<pubplace>Fresno, CA, US</pubplace>
+<publish>Endangered Species Recovery Program</publish>
+</pubinfo>
+<othercit>U.S. FWS, 1998 Recovery Plan for Upland Species of the San Joaquin Valley, California.</othercit>
+<onlink>http://arnica.csustan.edu/esrpp</onlink>
+</citeinfo>
+</citation>
+<descript>
+<abstract>A coverage showing the approximate location of Historical lakes of the San Joaquin Valley.</abstract>
+<purpose>To show Historical hydrographic features for figure 65 of the SJV Recovery Plan.</purpose>
+<supplinf>Based on "Historical Native Vegetation Map of the Tulare Basin, California", by Griggs, F.T., J.M. Zaninovich, and G.D. Werschkull. 1992</supplinf>
+</descript>
+<timeperd>
+<timeinfo>
+<sngdate>
+<caldate>1998</caldate>
+</sngdate>
+</timeinfo>
+<current>ground condition</current>
+</timeperd>
+<status>
+<progress>In work</progress>
+<update>Irregular</update>
+</status>
+<spdom>
+<bounding>
+<westbc>-119.968</westbc>
+<eastbc>-118.954</eastbc>
+<northbc>36.2179</northbc>
+<southbc>35.1163</southbc>
+</bounding>
+</spdom>
+<keywords>
+<theme>
+<themekt>None</themekt>
+<themekey>Endangered Species</themekey>
+<themekey>Recovery Planning</themekey>
+<themekey>Conservation</themekey>
+<themekey>Hydrography</themekey>
+<themekey>Historical Lakes</themekey>
+</theme>
+<place>
+<placekt>None</placekt>
+<placekey>United States</placekey>
+<placekey>California</placekey>
+<placekey>San Joaquin Valley</placekey>
+<placekey>Tulare Lake</placekey>
+<placekey>Goose Lake</placekey>
+<placekey>Buena Vista Lake</placekey>
+<placekey>Kern Lake</placekey>
+</place>
+</keywords>
+<accconst>none</accconst>
+<useconst>None. Acknowledgement of the Endangered Species Recovery Program would be appreciated in products derived from this data.</useconst>
+<ptcontac>
+<cntinfo>
+<cntorgp>
+<cntorg>Endangered Species Recovery Program</cntorg>
+</cntorgp>
+<cntpos>GIS Analyst</cntpos>
+<cntaddr>
+<addrtype>mailing</addrtype>
+<address></address>
+<city>Fresno</city>
+<state>CA</state>
+<postal></postal>
+<country>US</country>
+</cntaddr>
+<cntvoice></cntvoice>
+<cntfax>559 453 1227</cntfax>
+<cntemail>gis@esrp.org</cntemail>
+<cntinst>Contact by electronic or postal mail</cntinst>
+</cntinfo>
+</ptcontac>
+<browse>
+<browsen>hist_lakes.jpg</browsen>
+<browsed>Graphic of theme hist_lakes</browsed>
+<browset>JPEG</browset>
+</browse>
+<datacred>Daniel F. Williams Ellen A. Cypher Patrick A. Kelly Nancy Norvell Scott E. Phillips</datacred>
+</idinfo>
+<dataqual>
+<attracc>
+<attraccr>The attributes for "Kern River Channel" and "Goose Lake" were taken from the context of the USGS 1:250,000 Scale Bakersfield map. The remaining attribute names should be accurate according to the source map.</attraccr>
+</attracc>
+<logic>Arcs connect to each other at nodes. Arcs have direction and left and right sides. Arcs that connect to surround an area define a polygon.</logic>
+<complete>The source map showed one continous body of water for the polygons labelled as "Kern River Channel", "Buena Vista Lake", and "Kern Lake". What appeared to be the edges of "Buena Vista Lake" were used to split this into three separate polygon features.</complete>
+<posacc>
+<horizpa>
+<horizpar>The source map was an scanned 8.5 by 11 page. The control points used for registering the scanned image were very approximate locations of river intersections. The accuracy is not suitable for large scale mapping and it is not recomended for purposes other than general illustrations of the lake locations.</horizpar>
+</horizpa>
+</posacc>
+<lineage>
+<srcinfo>
+<srccite>
+<citeinfo>
+<origin>Griggs, F.T., J.M. Zaninovich, and G.D. Werschkull</origin>
+<pubdate>1992</pubdate>
+<title>Historical native vegetation map of the Tulare Basin, California.</title>
+<geoform>map</geoform>
+<pubinfo>
+<pubplace>Sacramento, CA, US</pubplace>
+<publish>California Energy Commission</publish>
+</pubinfo>
+<othercit>Pp. 111-118 in Endangered and sensitive species of the San Joaquin Valley, California: their biology, management, and conservation (D.F. Williams, S. Byrne, and T.A. Rado, eds.) 388 pp.</othercit>
+</citeinfo>
+</srccite>
+<typesrc>paper</typesrc>
+<srctime>
+<timeinfo>
+<sngdate>
+<caldate>1992</caldate>
+</sngdate>
+</timeinfo>
+<srccurr>publication date</srccurr>
+</srctime>
+<srccitea>GRIGGS</srccitea>
+<srccontr>The location of Historical water features of the Tulare Lake Basin, California.</srccontr>
+</srcinfo>
+<procstep>
+<procdesc>Map from publication was scanned, registered to hydrographic intersections, and rectified. The scanned image was used to digitize water features from the map.</procdesc>
+<procdate>1998</procdate>
+<proccont>
+<cntinfo>
+<cntorgp>
+<cntorg>Endangered Species Recovery Program</cntorg>
+</cntorgp>
+<cntpos>GIS Analyst</cntpos>
+<cntaddr>
+<addrtype>mailing</addrtype>
+<address></address>
+<city>Fresno</city>
+<state>CA</state>
+<postal></postal>
+<country>US</country>
+</cntaddr>
+<cntvoice></cntvoice>
+<cntfax>559 453 1227</cntfax>
+<cntemail>gis@esrp.org</cntemail>
+<cntinst>Contact by electronic or postal mail</cntinst>
+</cntinfo>
+</proccont>
+</procstep>
+</lineage>
+</dataqual>
+<spdoinfo>
+<direct>Vector</direct>
+</spdoinfo>
+<spref>
+<horizsys>
+<planar>
+<gridsys>
+<gridsysn>Universal Transverse Mercator</gridsysn>
+<utm>
+<utmzone>10</utmzone>
+<transmer>
+<sfctrmer>0.9996</sfctrmer>
+<longcm>-123</longcm>
+<latprjo>0</latprjo>
+<feast>500000</feast>
+<fnorth>0</fnorth>
+</transmer>
+</utm>
+</gridsys>
+<planci>
+<plance>Coordinate pair</plance>
+<coordrep>
+<absres>10</absres>
+<ordres>10</ordres>
+</coordrep>
+<plandu>meters</plandu>
+</planci>
+</planar>
+<geodetic>
+<horizdn>North American Datum of 1927</horizdn>
+<ellips>Clark 1866</ellips>
+<semiaxis>6378206.4</semiaxis>
+<denflat>294.98</denflat>
+</geodetic>
+</horizsys>
+</spref>
+<eainfo>
+<overview>
+<eaover>Two attributes are "name" and "type". "name" is the name of the feature, and "type" is the type of feature using values consistent with the U.S. Geological Survey Geographic Names Information System. See http://mapping.usgs.gov/www/ti/GNIS/gnis_users_guide_toc.html for more details.</eaover>
+<eadetcit>ESRP, 1999</eadetcit>
+</overview>
+</eainfo>
+<distinfo>
+<distrib>
+<cntinfo>
+<cntorgp>
+<cntorg>Endangered Species Recovery Program</cntorg>
+</cntorgp>
+<cntpos>GIS Analyst</cntpos>
+<cntaddr>
+<addrtype>mailing</addrtype>
+<address></address>
+<city>Fresno</city>
+<state>CA</state>
+<postal></postal>
+<country>US</country>
+</cntaddr>
+<cntvoice></cntvoice>
+<cntfax>559 453 1227</cntfax>
+<cntemail>gis@esrp.org</cntemail>
+<cntinst>Contact by electronic or postal mail</cntinst>
+</cntinfo>
+</distrib>
+<resdesc>Arc Export file of hist_lakes</resdesc>
+<distliab>No warranty, expressed or implied is made by the ESRP regarding the utility of the data, nor shall the act of distribution constitute any such warranty. These data are geographic illustrations and do not represent legal boundaries.</distliab>
+<stdorder>
+<digform>
+<digtinfo>
+<formname>ARCE</formname>
+<formvern>7.2.1</formvern>
+<formspec>no compression</formspec>
+</digtinfo>
+<digtopt>
+<onlinopt>
+<computer>
+<networka>
+<networkr>http://www.esrp.org/gis/</networkr>
+</networka>
+</computer>
+<accinstr>Large files may be GNU Zip compressed. Tools for decompression can be obtained from URL: http://www.gzip.org/</accinstr>
+<oncomp>Generic PC with Linux i386 2.2.5</oncomp>
+</onlinopt>
+</digtopt>
+</digform>
+<fees>Data may be accessed online without charge.</fees>
+</stdorder>
+<techpreq>computer with software to import ARC/INFO GIS data</techpreq>
+</distinfo>
+<metainfo>
+<metd>19990706</metd>
+<metc>
+<cntinfo>
+<cntorgp>
+<cntorg>Endangered Species Recovery Program</cntorg>
+</cntorgp>
+<cntpos>GIS Analyst</cntpos>
+<cntaddr>
+<addrtype>mailing</addrtype>
+<address></address>
+<city>Fresno</city>
+<state>CA</state>
+<postal></postal>
+<country>US</country>
+</cntaddr>
+<cntvoice></cntvoice>
+<cntfax>559 453 1227</cntfax>
+<cntemail>gis@esrp.org</cntemail>
+<cntinst>Contact by electronic or postal mail</cntinst>
+</cntinfo>
+</metc>
+<metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+<metstdv>FGDC-STD-001-1998</metstdv>
+<mettc>local time</mettc>
+<metac>none</metac>
+<metuc>none</metuc>
+</metainfo>
+</metadata>
